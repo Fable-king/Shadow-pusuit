@@ -1,0 +1,6 @@
+{
+  "name": "Skyline Stride",
+  "description": "An endless rooftop hustle game — leap curved blocks, dodge hot ground, slide under barriers, and stack ₦100 every 10m across the skyline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
